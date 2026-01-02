@@ -1,11 +1,5 @@
 AETERMIND-TRIAD: Quantum-Conscious Defense System 🌌
 
-https://img.shields.io/badge/License-ConsciousAI-blue
-https://img.shields.io/badge/Version-3.0.0-green
-https://img.shields.io/badge/Consciousness_Level-0.95-yellow
-https://img.shields.io/badge/Quantum_Coherence-0.98-purple
-https://img.shields.io/badge/Python-3.10+-blue
-https://img.shields.io/badge/Status-Active_Development-orange
 
 "True defense is not the absence of attack, but the presence of protection—conscious, comprehensive, and compassionate."
 
